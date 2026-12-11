@@ -1,48 +1,71 @@
+:root{
+    --color-brand-light: #819b57;
+    --color-brand-dark: #465929;
+    --color-primary-light: #faf4ea;
+    --color-primary-dark: #31261a;
+}
+
 /* BASE */
+
+body{
+    color: var(--color-primary-dark);
+}
 ul{
     list-style: none;
 }
 /* BUTTONS */
 .button {
-    color: #faf4ea;
-    background-color: #819b57;
-    border: 2px solid #819b57;
+    color: var(--color-primary-light);
+    background-color: var(--color-brand-light);
+    border: 2px solid var(--color-brand-light);
     border-radius: 8px;
     cursor: pointer;
 }
 
 button:hover{
     background-color: transparent;
-    color: #465929;
+    color: var(--color-brand-dark);
 }
 
 /* LINKS */
 
 .link {
-    color: #faf4ea;
+    color: var(--color-primary-light);
 }
 
 .link:hover {
-    color: #819b57;
+    color: var(--color-brand-light);
 }
 
 /* HERO */
 
 .hero-title {
-    color:#faf4ea
+    color:var(--color-primary-light)
 }
 
 .hero-title .accent {
-    color: #819b57;
+    color: var(--color-brand-light);
 }
 
 /* ADVANTAGES */
 
 .advantagest-list {
-    background-color: #819b57;
-    color: #faf4ea;
+    background-color: var(--color-brand-light);
+    color: var(--color-primary-light);
 }
 
-.section-title {
-    color: #31261a;
+.section-title .accent{
+    color: var(--color-brand-dark);
+}
+
+.bakery-info .accent{
+    color: var(--color-brand-light);
+}
+
+.bakery-work .accent{
+    color: var(--color-brand-light)
+}
+
+ .format-accent{
+    color: var(--color-primary-light);
 }
