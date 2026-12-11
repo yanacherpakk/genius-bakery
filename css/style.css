@@ -1,3 +1,8 @@
+/* BASE */
+ul{
+    list-style: none;
+}
+/* BUTTONS */
 .button {
     color: #faf4ea;
     background-color: #819b57;
@@ -9,4 +14,35 @@
 button:hover{
     background-color: transparent;
     color: #465929;
+}
+
+/* LINKS */
+
+.link {
+    color: #faf4ea;
+}
+
+.link:hover {
+    color: #819b57;
+}
+
+/* HERO */
+
+.hero-title {
+    color:#faf4ea
+}
+
+.hero-title .accent {
+    color: #819b57;
+}
+
+/* ADVANTAGES */
+
+.advantagest-list {
+    background-color: #819b57;
+    color: #faf4ea;
+}
+
+.section-title {
+    color: #31261a;
 }
