@@ -32,12 +32,21 @@
 
 /* BASE */
 
+*{
+    box-sizing: border-box;
+}
+
 body{
     color: var(--color-primary-dark);
     font-family: Poppins, sans-serif;
     font-size: 18px;
     font-weight: 400;
     line-height: 1.5;
+    margin: 0;
+}
+
+h1, h2, h3, h5, h6, p{
+    margin-top: 0;
 }
 
 address{
@@ -46,6 +55,25 @@ address{
 
 ul{
     list-style: none;
+}
+
+.section{
+    padding: 48px 0;
+}
+
+.visually-hidden{
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.container{
+    width: 100%;
+    max-width: 1288px;
+    margin: 0 auto;
 }
 
 /* LINKS */
@@ -64,6 +92,7 @@ ul{
 
 /* BUTTONS */
 .button {
+    padding: 16px 32px;
     color: var(--color-primary-light);
     font-weight: 600;
     background-color: var(--color-brand-light);
@@ -77,14 +106,18 @@ button:hover{
     color: var(--color-brand-dark);
 }
 
-
 /* HERO */
+
+.hero-section{
+    padding: 272px 0;
+}
 
 .hero-title {
     color:var(--color-primary-light);
     text-align: center;
     font-size: 128px;
     font-weight: 900;
+    margin-bottom: 0;
 }
 
 .hero-title .accent {
@@ -124,13 +157,24 @@ button:hover{
     text-transform: uppercase;
 }
 
+.tradisions-section{
+    padding-top: 96px;
+}
 
+.traditions-title{
+    margin-bottom: 42px;
+}
 
 /* CHEF SECTION*/
 
 .chef-title{
+    margin-bottom: 16px;
     font-size: 40px;
-    font-weight: 600;
+    font-weight: 600; 
+}
+
+.chefs-title{
+    margin-bottom: 80px;
 }
 
 /* FORMAT SECTION*/
@@ -145,6 +189,17 @@ button:hover{
     font-size: 14px;
     font-weight: 300;
 }
+
+.formats-title{
+    margin-bottom: 80px;
+}
+
+ /*CONTACTS*/
+
+.contacs-title {
+    margin-bottom: 16px;
+}
+
 
 /* FOOTER*/
 
